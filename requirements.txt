@@ -1,0 +1,7 @@
+python-dotenv
+mysql-connector-python
+langchain
+langchain-groq
+langchain-community
+sqlalchemy
+pymysql
